@@ -17,6 +17,6 @@ Generate clean tutorial documents on Windows in seconds. Built for IT teams, tra
 - **Multi-language** – Supports 6 European languages including English and Czech.
 
 ### Get the App
-Pay $11.99 once for lifetime access: **[Download on Gumroad](https://gumroad.com)**
+Pay $11.99 once for lifetime access: **[Download on Gumroad](https://xpetr.gumroad.com/l/vcojjf)**
 
 🌐 **Website:** https://github.io
