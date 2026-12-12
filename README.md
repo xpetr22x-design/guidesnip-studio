@@ -1,9 +1,9 @@
 # GuideSnip Studio
-<img width="1402" height="1016" alt="Snímek obrazovky 2026-12-12 121453" src="https://github.com/user-attachments/assets/8ae22d02-8ac9-47fd-a054-ad33dd933041" />
-<img width="1920" height="1020" alt="Snímek obrazovky 2026-12-12 121436" src="https://github.com/user-attachments/assets/5a9ac644-e71b-4303-ac07-7c0e19465285" />
-<img width="1920" height="1020" alt="Snímek obrazovky 2026-12-12 121404" src="https://github.com/user-attachments/assets/b126c9dc-fa14-4be1-ac61-69758a69f425" />
-<img width="1920" height="1020" alt="Snímek obrazovky 2026-12-12 121037" src="https://github.com/user-attachments/assets/b2d6a9c0-3375-4abd-8486-a6568e7f8cb5" />
-<img width="1344" height="756" alt="image_25b70ef4" src="https://github.com/user-attachments/assets/b0cf174c-cd89-455e-9505-39a867399f41" />
+<img width="1344" height="756" alt="1 png" src="https://github.com/user-attachments/assets/68254a9c-d939-4d93-81d6-236c82de242b" />
+<img width="1920" height="1020" alt="2 png" src="https://github.com/user-attachments/assets/41a03308-8ebb-4fde-b720-36ba7ca5dbd4" />
+<img width="1920" height="1020" alt="3 png" src="https://github.com/user-attachments/assets/b818b793-6faa-4cb0-b409-946ee36f12dc" />
+<img width="1920" height="1020" alt="4 png" src="https://github.com/user-attachments/assets/fe89b277-0b77-4672-82da-16dae3897174" />
+<img width="1402" height="1016" alt="5 png" src="https://github.com/user-attachments/assets/c7078f59-a4b7-4dc5-85a2-8cb446729f56" />
 
 
 Generate clean tutorial documents on Windows in seconds. Built for IT teams, trainers, and creators who want local privacy without recurring fees.
